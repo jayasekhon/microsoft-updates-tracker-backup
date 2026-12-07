@@ -205,7 +205,7 @@
    "first_seen": "2026-10-29",
    "id": "post-18d2ccfc1867",
    "kind": "post",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
    "modified": "2026-09-25",
    "product": "studio",
    "source": "Copilot Studio blog",
@@ -239,7 +239,7 @@
    "first_seen": "2026-10-29",
    "id": "post-2160ad9a9fff",
    "kind": "post",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
    "modified": "2026-10-01",
    "product": "studio",
    "source": "Copilot Studio blog",
@@ -274,7 +274,7 @@
    "first_seen": "2026-10-29",
    "id": "post-2323f4474670",
    "kind": "post",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
    "modified": "2026-10-21",
    "product": "studio",
    "source": "Copilot Studio blog",
@@ -1013,7 +1013,7 @@
    "first_seen": "2026-10-29",
    "id": "post-67722ad4002b",
    "kind": "post",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
    "modified": "2026-10-15",
    "product": "studio",
    "source": "Copilot Studio blog",
@@ -1189,7 +1189,7 @@
    "first_seen": "2026-10-29",
    "id": "post-8d4a5bf8d2b9",
    "kind": "post",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
    "modified": "2026-10-28",
    "product": "studio",
    "source": "Copilot Studio blog",
@@ -1900,7 +1900,7 @@
    "first_seen": "2026-10-29",
    "id": "post-eec3e8075041",
    "kind": "post",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
    "modified": "2026-10-07",
    "product": "studio",
    "source": "Copilot Studio blog",
@@ -28790,30 +28790,39 @@
   },
   "rm-566873": {
    "ai": {
-    "action": "admin",
-    "action_note": "Review and configure safe-sharing policies to prevent credential oversharing.",
+    "action": "awareness",
+    "action_note": "",
     "audience": [
      "IT admins",
      "Makers & developers",
      "Security & compliance"
     ],
-    "date": "2026-11-06",
-    "hash": "8bb194bb89d0",
+    "date": "2026-12-07",
+    "hash": "1e2c63bd0e44",
     "impact": "medium",
-    "model": "gemini-flash-lite-latest",
-    "summary": "Organizations can now enforce safe-sharing policies by detecting unsafe maker credentials in agents and flows. This helps prevent identity leakage, privilege escalation, and unintended access.",
-    "v": 2
+    "model": "rules",
+    "summary": "This feature helps organizations reduce security risk by preventing agents and flows from being shared when they rely on unsafe identities, such as maker credentials."
    },
    "apps": [],
    "clouds": [
     "Worldwide (Standard Multi-Tenant)"
    ],
    "created": "2026-07-01",
-   "description": "This feature helps organizations reduce security risk by preventing agents and flows from being shared when they rely on unsafe identities, such as maker credentials. By detecting identity oversharing early and enforcing safe‑sharing policies at publish and share time, customers can avoid identity leakage, privilege escalation, and unintended access - while still allowing makers to build and iterate safely within approved guardrails.",
+   "description": "This feature helps organizations reduce security risk by preventing agents and flows from being shared when they rely on unsafe identities, such as maker credentials. By detecting identity oversharing early and enforcing safe‑sharing policies at publish and share time, customers can avoid identity leakage, privilege escalation, and unintended access - while still allowing makers to build and iterate safely within approved guardrails.\n\nThis item is no longer accurate and is being removed from the roadmap. We apologize for the inconvienence.",
    "events": [
     {
      "date": "2026-07-01",
      "type": "new"
+    },
+    {
+     "date": "2026-12-07",
+     "from": "In development",
+     "to": "Cancelled",
+     "type": "status"
+    },
+    {
+     "date": "2026-12-07",
+     "type": "details"
     }
    ],
    "first_seen": "2026-10-29",
@@ -28821,7 +28830,7 @@
    "id": "rm-566873",
    "kind": "feature",
    "last_seen": "2026-12-07",
-   "modified": "2026-07-01",
+   "modified": "2026-12-07",
    "more_info_url": null,
    "platforms": [
     "Web"
@@ -28838,37 +28847,46 @@
     "Microsoft Copilot Studio"
    ],
    "source": "Microsoft 365 Roadmap",
-   "status": "In development",
-   "text_hash": "8bb194bb89d0",
+   "status": "Cancelled",
+   "text_hash": "1e2c63bd0e44",
    "title": "Enforce safe sharing by detecting credential oversharing",
    "url": "https://www.microsoft.com/microsoft-365/roadmap?featureid=566873"
   },
   "rm-566997": {
    "ai": {
     "action": "admin",
-    "action_note": "Review your agent authentication policies and prepare to configure credential blocking.",
+    "action_note": "Review the admin controls and decide how to configure this for your organisation.",
     "audience": [
      "IT admins",
-     "Security & compliance",
-     "Makers & developers"
+     "Makers & developers",
+     "Security & compliance"
     ],
-    "date": "2026-11-06",
-    "hash": "a567c3b7e8f7",
+    "date": "2026-12-07",
+    "hash": "4c695431d423",
     "impact": "medium",
-    "model": "gemini-flash-lite-latest",
-    "summary": "Admins will soon be able to block the use of maker-provided credentials for authentication in AI agents. This security control helps enforce compliance policies and prevents unauthorized access to sensitive systems.",
-    "v": 2
+    "model": "rules",
+    "summary": "By blocking the use of maker's credentials by AI agents, admins can increase the security and compliance of agents in their organizations: Prevent unauthorized access to sensitive systems or data that the maker's credentials might have access to."
    },
    "apps": [],
    "clouds": [
     "Worldwide (Standard Multi-Tenant)"
    ],
    "created": "2026-07-02",
-   "description": "By blocking the use of maker's credentials by AI agents, admins can increase the security and compliance of agents in their organizations:\n- Prevent unauthorized access to sensitive systems or data that the maker's credentials might have access to.\n- Help organizations comply with data protection regulations (such as GDPR or HIPAA) by ensuring only authorized identities are used for data access.\n- Enable IT and security teams to enforce organizational policies around identity and access management.\n- Increase trust among stakeholders and IT departments, making it easier to adopt AI agents at scale.",
+   "description": "By blocking the use of maker's credentials by AI agents, admins can increase the security and compliance of agents in their organizations:\n\nPrevent unauthorized access to sensitive systems or data that the maker's credentials might have access to.\n\nHelp organizations comply with data protection regulations (such as GDPR or HIPAA) by ensuring only authorized identities are used for data access.\n\nEnable IT and security teams to enforce organizational policies around identity and access management.\n\nIncrease trust among stakeholders and IT departments, making it easier to adopt AI agents at scale.\n\nThis item is no longer accurate and is being removed from the roadmap. We apologize for the inconvienence.",
    "events": [
     {
      "date": "2026-07-02",
      "type": "new"
+    },
+    {
+     "date": "2026-12-07",
+     "from": "In development",
+     "to": "Cancelled",
+     "type": "status"
+    },
+    {
+     "date": "2026-12-07",
+     "type": "details"
     }
    ],
    "first_seen": "2026-10-29",
@@ -28876,7 +28894,7 @@
    "id": "rm-566997",
    "kind": "feature",
    "last_seen": "2026-12-07",
-   "modified": "2026-07-02",
+   "modified": "2026-12-07",
    "more_info_url": null,
    "platforms": [
     "Web"
@@ -28893,8 +28911,8 @@
     "Microsoft Copilot Studio"
    ],
    "source": "Microsoft 365 Roadmap",
-   "status": "In development",
-   "text_hash": "a567c3b7e8f7",
+   "status": "Cancelled",
+   "text_hash": "4c695431d423",
    "title": "Block the use of maker-provided credentials for authentication",
    "url": "https://www.microsoft.com/microsoft-365/roadmap?featureid=566997"
   },
@@ -36257,11 +36275,11 @@
  },
  "meta": {
   "last_counts": {
-   "changed": 0,
+   "changed": 2,
    "new": 0,
-   "removed": 2
+   "removed": 0
   },
-  "updated_at": "2026-12-07T17:09:43+00:00",
+  "updated_at": "2026-12-07T20:11:29+00:00",
   "warnings": []
  },
  "schema": 1
