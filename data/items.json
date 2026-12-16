@@ -169,7 +169,7 @@
    "first_seen": "2026-11-26",
    "id": "post-13ddfca8e5a3",
    "kind": "post",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-16",
    "modified": "2026-10-29",
    "product": "m365",
    "source": "Microsoft 365 / Copilot blog",
@@ -315,6 +315,39 @@
    "text_hash": "5950862610ce",
    "title": "Build apps in Copilot Cowork and Copilot Studio",
    "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/build-apps-in-copilot-cowork-and-copilot-studio/"
+  },
+  "post-25f9ab38a23a": {
+   "ai": {
+    "action": "awareness",
+    "action_note": "",
+    "audience": [
+     "IT admins"
+    ],
+    "date": "2026-12-16",
+    "hash": "f16c07aeb447",
+    "impact": "medium",
+    "model": "rules",
+    "summary": "Welcome to the first post in Science Spotlight, a new series featuring cutting-edge AI research from the applied science team behind OneDrive and SharePoint."
+   },
+   "categories": [],
+   "created": "2026-12-16",
+   "description": "Welcome to the first post in Science Spotlight, a new series featuring cutting-edge AI research from the applied science team behind OneDrive and SharePoint. In each post, we'll take you behind the science that goes into our products, including the models and methods we develop, the evaluation frameworks we use to measure them, and the work it takes to bring state-of-the-art AI to the people and organizations who rely on OneDrive and SharePoint every day. We hope you enjoy the series.\n\nIntroduction\n\nOrganizations store and collaborate on their most important documents in SharePoint, including contracts, financial filings, policies, and scanned forms. When Copilot or an agent in SharePoint answers a question over this content, answer quality depends on document understanding; meaning the ability to parse heterogeneous layouts, extract values from tables and figures, and reason across pages within documents. Measuring that capability rigorously is a core part of how we evaluate AI in SharePoint.\n\nPublic benchmarks are a natural starting point, but they are static collections of documents and questions, and static benchmarks can saturate. As state-of-the-art AI models improve, quality",
+   "events": [
+    {
+     "date": "2026-12-16",
+     "type": "new"
+    }
+   ],
+   "first_seen": "2026-12-16",
+   "id": "post-25f9ab38a23a",
+   "kind": "post",
+   "last_seen": "2026-12-16",
+   "modified": "2026-12-16",
+   "product": "sharepoint",
+   "source": "SharePoint blog (Tech Community)",
+   "text_hash": "f16c07aeb447",
+   "title": "Science Spotlight: AI Models Keep Getting Smarter. Are Your Benchmarks Keeping Up?",
+   "url": "https://techcommunity.microsoft.com/t5/microsoft-sharepoint-blog/science-spotlight-ai-models-keep-getting-smarter-are-your/ba-p/4581522"
   },
   "post-261cc21e9045": {
    "ai": {
@@ -831,7 +864,7 @@
    "first_seen": "2026-11-26",
    "id": "post-4f358f003426",
    "kind": "post",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-16",
    "modified": "2026-11-17",
    "product": "m365",
    "source": "Microsoft 365 / Copilot blog",
@@ -1224,7 +1257,7 @@
    "first_seen": "2026-11-26",
    "id": "post-911832c4dd3c",
    "kind": "post",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-16",
    "modified": "2026-11-16",
    "product": "m365",
    "source": "Microsoft 365 / Copilot blog",
@@ -1692,7 +1725,7 @@
    "first_seen": "2026-11-26",
    "id": "post-d96cc91376e5",
    "kind": "post",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-16",
    "modified": "2026-10-23",
    "product": "m365",
    "source": "Microsoft 365 / Copilot blog",
@@ -1866,7 +1899,7 @@
    "first_seen": "2026-11-26",
    "id": "post-eb2ade924954",
    "kind": "post",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-16",
    "modified": "2026-11-05",
    "product": "m365",
    "source": "Microsoft 365 / Copilot blog",
@@ -37316,11 +37349,11 @@
  },
  "meta": {
   "last_counts": {
-   "changed": 4,
-   "new": 3,
+   "changed": 0,
+   "new": 1,
    "removed": 0
   },
-  "updated_at": "2026-12-16T01:18:32+00:00",
+  "updated_at": "2026-12-16T16:03:24+00:00",
   "warnings": []
  },
  "schema": 1
