@@ -239,7 +239,7 @@
    "first_seen": "2026-10-29",
    "id": "post-2160ad9a9fff",
    "kind": "post",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "modified": "2026-10-01",
    "product": "studio",
    "source": "Copilot Studio blog",
@@ -274,7 +274,7 @@
    "first_seen": "2026-10-29",
    "id": "post-2323f4474670",
    "kind": "post",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "modified": "2026-10-21",
    "product": "studio",
    "source": "Copilot Studio blog",
@@ -1046,7 +1046,7 @@
    "first_seen": "2026-10-29",
    "id": "post-67722ad4002b",
    "kind": "post",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "modified": "2026-10-15",
    "product": "studio",
    "source": "Copilot Studio blog",
@@ -1160,6 +1160,39 @@
    "title": "New and improved: Computer-using agents, a new workflows experience, and real-time voice experiences",
    "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-computer-using-agents-a-new-workflows-experience-and-real-time-voice-experiences/"
   },
+  "post-878068ba37ef": {
+   "ai": {
+    "action": "awareness",
+    "action_note": "",
+    "audience": [
+     "Makers & developers"
+    ],
+    "date": "2026-12-28",
+    "hash": "8db6cfd35ee8",
+    "impact": "medium",
+    "model": "rules",
+    "summary": "Explore what’s new in Copilot Studio, November 2026: MCP apps, agent memory, developer tools, new governance capabilities, and more."
+   },
+   "categories": [],
+   "created": "2026-12-09",
+   "description": "Explore what’s new in Copilot Studio, November 2026: MCP apps, agent memory, developer tools, new governance capabilities, and more.",
+   "events": [
+    {
+     "date": "2026-12-09",
+     "type": "new"
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "id": "post-878068ba37ef",
+   "kind": "post",
+   "last_seen": "2026-12-28",
+   "modified": "2026-12-09",
+   "product": "studio",
+   "source": "Copilot Studio blog",
+   "text_hash": "8db6cfd35ee8",
+   "title": "New and improved: MCP apps, msagent CLI, and other powerful agent capabilities in Microsoft Copilot Studio",
+   "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-mcp-apps-msagent-cli-and-other-powerful-agent-capabilities-in-microsoft-copilot-studio/"
+  },
   "post-8d334ff70e25": {
    "ai": {
     "action": "awareness",
@@ -1222,7 +1255,7 @@
    "first_seen": "2026-10-29",
    "id": "post-8d4a5bf8d2b9",
    "kind": "post",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "modified": "2026-10-28",
    "product": "studio",
    "source": "Copilot Studio blog",
@@ -1584,7 +1617,7 @@
    "first_seen": "2026-11-27",
    "id": "post-bba8037dc9de",
    "kind": "post",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "modified": "2026-11-09",
    "product": "studio",
    "source": "Copilot Studio blog",
@@ -1794,7 +1827,7 @@
    "first_seen": "2026-11-27",
    "id": "post-dc1f937dca8e",
    "kind": "post",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "modified": "2026-11-04",
    "product": "studio",
    "source": "Copilot Studio blog",
@@ -1863,7 +1896,7 @@
    "first_seen": "2026-11-27",
    "id": "post-de85f4736d15",
    "kind": "post",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "modified": "2026-11-18",
    "product": "studio",
    "source": "Copilot Studio blog",
@@ -1969,7 +2002,7 @@
    "first_seen": "2026-10-29",
    "id": "post-eec3e8075041",
    "kind": "post",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "modified": "2026-10-07",
    "product": "studio",
    "source": "Copilot Studio blog",
@@ -37681,10 +37714,10 @@
  "meta": {
   "last_counts": {
    "changed": 0,
-   "new": 0,
-   "removed": 1
+   "new": 1,
+   "removed": 0
   },
-  "updated_at": "2026-12-28T14:28:27+00:00",
+  "updated_at": "2026-12-28T17:13:55+00:00",
   "warnings": []
  },
  "schema": 1
